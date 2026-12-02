@@ -29,6 +29,10 @@ Based in Seattle. Currently building always-on autonomous agents, the harnesses 
 
 *If harness-loop and memory-doctor are the two halves of one agent's reliability, agent-workspace is the third axis: continuity **across** agents and context resets.*
 
+**[agent-triggers](https://github.com/jingchaodev/agent-triggers)** — An open, tested collection of trigger specs that turn event-less sources into events any agent can act on. Most of the things a proactive agent should notice never send a webhook: a status email, an RSS feed, a careers page, a terms-of-service page, or something that *should* have happened and didn't. Each trigger is declarative YAML with mandatory positive and near-miss negative samples, verification metadata, and versioned parse rules with drift detection, so a trigger that silently stops matching is caught by its match rate rather than discovered weeks later. Ships a schema, a sample tester, and a small Python + SQLite reference runtime (polite HTTP fetcher, read-only Gmail adapter, feed / list-diff / content-hash / absence / combination triggers, scheduler). Five triggers are verified against live public sources.
+
+*Skills decide **how** an agent acts; triggers decide **when**. agent-triggers is the sensing layer that lets an agent start the conversation instead of waiting for one.*
+
 **[skills-lab](https://github.com/jingchaodev/skills-lab)** — A library of reusable [Agent Skills](https://code.claude.com/docs/en/skills) for Claude Code, plus the authoring principles behind them. Covers research, code/design review, incident response, and an oncall-agent that composes a set of specialist skills into one assistant. As much about *how to write skills an agent will actually invoke correctly* as the skills themselves.
 
 **[.dotfiles](https://github.com/jingchaodev/.dotfiles)** — Tools and settings for a fast agent-driven dev environment.
